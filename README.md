@@ -1,50 +1,52 @@
-# E-Commerce Sales Performance Dashboard
+# E-Commerce Sales Performance Dashboard (Ecom Express)
 
 ## 📊 Project Overview
-This project is an end-to-end Data Analysis project focused on an e-commerce dataset for **E-Com Express**. The dashboard provides actionable insights into sales trends, product performance, and delivery efficiency to help stakeholders make data-driven decisions.
+This project transforms raw e-commerce data into a strategic tool for tracking revenue and operational health. By analyzing **$1.25bn in total revenue**, this dashboard provides a 360-degree view of sales trends, regional performance across India, and critical operational friction points.
 
 ## 🖼️ Dashboard Preview
-![Dashboard Preview](Screenshots/Screenshot1.png)
-*Note: This project is currently in active development. Phase 1 (Core Metrics) is complete.*
+![Dashboard Preview](Screenshots/Screenshot1.jpeg)
+*Professional UI/UX designed using a branded "Ecom Express" blue-and-orange color palette.*
 
 ---
 
 ## 🛠️ Tech Stack & Skills
-* **Tool:** Power BI Desktop
-* **Data Cleaning:** Power Query (ETL)
-* **Data Modeling:** Star Schema (1-to-many relationships)
-* **Calculations:** DAX (Data Analysis Expressions)
+* **Tool:** Power BI Desktop 
+* **Dateaning:** Power Query (ETL) – Performed data profiling, handled null values, and standardized categorical data.
+* **Data Modeling:** Star Schema – Established 1-to-many relationships to ensure optimized report performance.
+* **Calculations:** DAX (Data Analysis Expressions) – Created custom measures for revenue, Average Order Value (AOV), and cancellation trends.
+* **AI Integration:** Leveraged **Copilot in Power BI** to accelerate report creation and natural language querying.
 
 ---
 
 ## 🚀 Key Features & Milestones
 
-### 1. Data Transformation (ETL)
-* Cleaned and standardized customer data (consistent capitalization, name merging).
-* Handled inconsistent "Operating System" data using **Conditional Columns**.
-* Managed null values in delivery dates specifically for cancelled orders to maintain data integrity.
+### 1. Advanced Data Transformation
+* **Data Integrity:** Handled inconsistent data types and standardized geographic naming for States and Regions.
+* **Operational Logic:** Managed null delivery dates specifically for the **29.72% cancelled orders** to maintain accurate time-series analysis.
 
-### 2. Data Modeling
-* Connected `Customers`, `Products`, and `Orders` tables via unique identifiers.
-* Optimized model performance by using the `RELATED` function instead of merging large tables.
+### 2. Strategic DAX Measures
+* **Revenue Tracking:** Created dynamic measures to calculate total sales and year-to-date performance.
+* **AOV (Average Order Value):** Monitored at **$112.85K** to track consumer spending power.
+* **Cancellation Analysis:** Built a KPI specifically to track the **$525.42M in Lost Revenue** from cancelled orders.
 
-### 3. DAX & Analytics
-Created custom measures to track business health, including:
-* **Total Sales:** `$ \text{SumX}(\text{Orders}, \text{Quantity} \times \text{Related}(\text{Price})) $`
-* **AOV (Average Order Value):** To measure consumer spending behavior.
-* **Cancellation Rate:** A critical KPI tracking the 29.7% of lost orders to identify friction points.
-
----
-
-## 📈 Current Project Status
-- [x] **Phase 1: Foundation** - Data cleaning, modeling, and primary KPI cards.
-- [x] **Phase 2: Sales Trends** - Time-series analysis and product distribution.
-- [ ] **Phase 3: Customer Insights** - Deep dive into regional performance (In Progress).
-- [ ] **Phase 4: Cancellation Analysis** - Root cause analysis for lost revenue (Planned).
+### 3. Professional Certification & Foundation
+This project was built as the practical application of the **Microsoft Data Analytics** learning path.
+* **Achievements:** Completed the "Get started with Microsoft data analytics" path and earned a professional trophy on **January 15, 2026**.
+* **Verified Modules:** * Discover Data Analysis
+    * Get started building with Power BI 
+    * Introduction to end-to-end analytics using Microsoft Fabric
+    * Get started with Copilot in Power BI 
 
 ---
 
-## 📂 How to Use
-1.  Clone this repository.
-2.  Open the `E-Commerce_Analysis.pbix` file using **Power BI Desktop**.
-3.  Ensure the data source paths in Power Query point to the `/Data` folder in this repo.
+## 📈 Executive Summary & Insights
+* **Top Category:** **Laptops** are the primary revenue driver, contributing roughly **$0.4bn** to total sales.
+* **Top Region:** **Maharashtra** leads the states in revenue generation, followed closely by Gujarat.
+* **Risk Factor:** The **29.72% cancellation rate** represents a significant opportunity for logistics and supply chain optimization.
+
+---
+
+## 📂 How to Explore
+1. Clone this repository to your local machine.
+2. Open the `firstProject.pbix` file using **Power BI Desktop**.
+3. View my verified achievements: [Microsoft Learn Profile - KALUBOWILA K SU](https://learn.microsoft.com/en-us/users/kalubowilaksu-6851/achievements/print/nmb9ak8f).
